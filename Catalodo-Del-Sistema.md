@@ -1,6 +1,6 @@
-# 📌 Catálogo de Requisitos del Sistema — MataGame
+# Catálogo de Requisitos del Sistema — MataGame
 
-## ✅ Requisitos Funcionales (RF)
+## Requisitos Funcionales (RF)
 
 | ID | Nombre del requisito | Descripción |
 |----|---------------------|-------------|
@@ -15,7 +15,7 @@
 
 ---
 
-## 🔒 Requisitos No Funcionales (RNF)
+## Requisitos No Funcionales (RNF)
 
 | ID | Tipo | Descripción |
 |----|------|-------------|
@@ -28,7 +28,7 @@
 
 ---
 
-## 📂 Requisitos de Diseño (RD)
+## Requisitos de Diseño (RD)
 
 | ID | Descripción |
 |----|-------------|
@@ -37,7 +37,7 @@
 
 ---
 
-## 🔧 Requisitos Técnicos (RT)
+## Requisitos Técnicos (RT)
 
 | ID | Descripción |
 |----|-------------|
