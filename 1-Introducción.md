@@ -6,7 +6,7 @@
 
 ## Principales características del sistema
 
-### ✅ Funcionalidad
+### Funcionalidad
 
 MetaGame permitirá a los usuarios ingresar con su avatar y explorar la tienda dentro del mundo virtual. El sistema ofrecerá la venta de productos digitales como:
 - Skins
@@ -21,7 +21,7 @@ También se habilitarán espacios publicitarios dentro de la tienda para promoci
 
 ---
 
-### ✅ Interfaz de usuario
+### Interfaz de usuario
 
 La interfaz de MetaGame estará diseñada para ser intuitiva, atractiva y fácil de navegar. Los usuarios podrán:
 - Explorar la tienda en 3D
@@ -34,7 +34,7 @@ El sistema será accesible desde computadoras, dispositivos móviles y la plataf
 
 ---
 
-### ✅ Seguridad
+### Seguridad
 
 Todas las compras y transacciones estarán protegidas mediante tecnología blockchain, asegurando:
 - Autenticidad de los activos digitales
