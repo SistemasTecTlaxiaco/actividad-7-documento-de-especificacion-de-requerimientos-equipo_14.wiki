@@ -1,36 +1,67 @@
 ## Introducción
 
-MetaGame es una plataforma virtual diseñada para ofrecer experiencias de entretenimiento e interacción social dentro de entornos digitales. A través de la integración de mundos virtuales, actividades recreativas y elementos personalizables, el sistema busca crear un espacio innovador donde los usuarios puedan divertirse, conectar con otros jugadores y acceder a contenido especial. Su objetivo principal es construir una comunidad activa dentro del metaverso, aprovechando tecnologías digitales para ofrecer experiencias dinámicas y personalizadas.
+**MetaGame** es una tienda virtual de videojuegos desarrollada dentro del metaverso de *The Sandbox*, diseñada para ofrecer una experiencia de compra inmersiva, social y gamificada. Su propósito es convertirse en un espacio innovador donde los usuarios puedan adquirir productos digitales exclusivos, comprar videojuegos, participar en actividades recreativas y conectar con otros jugadores dentro de un entorno 3D dinámico. A través de tecnología blockchain, interacción social y eventos temáticos, MetaGame busca construir una comunidad activa y participativa dentro del metaverso.
 
 ---
 
 ## Principales características del sistema
 
-### Funcionalidad
+### ✅ Funcionalidad
 
-El sistema de MetaGame permite que los usuarios accedan a distintos entornos virtuales para participar en mini-juegos, eventos, misiones y actividades sociales. Los usuarios podrán personalizar su avatar y su experiencia dentro del mundo virtual mediante ítems digitales exclusivos.  
-La plataforma facilitará la interacción entre jugadores, permitiendo la formación de comunidades, equipos y participación en competencias. Además, se integrarán sistemas de recompensas digitales, progresión dentro del juego y acceso a contenido especial, con el propósito de mantener el interés y la actividad constante dentro del entorno virtual.
+MetaGame permitirá a los usuarios ingresar con su avatar y explorar la tienda dentro del mundo virtual. El sistema ofrecerá la venta de productos digitales como:
+- Skins
+- Accesorios
+- Ítems coleccionables
+- Artículos de edición limitada  
+Todo respaldado por tecnología blockchain para garantizar propiedad auténtica y segura.
 
-### Interfaz de usuario
+La plataforma incluirá la venta de videojuegos en colaboración con desarrolladores, donde los usuarios podrán adquirir títulos completos, preventas o contenido digital. Además, se integrarán mini videojuegos, torneos y actividades interactivas que otorgarán recompensas, descuentos o artículos exclusivos para incentivar la participación constante.
 
-La interfaz de MetaGame será intuitiva, atractiva y accesible desde dispositivos móviles y de escritorio. Su diseño permitirá que los usuarios naveguen fácilmente a través de menús, actividades y espacios sociales.  
-El flujo dentro de la plataforma será claro: registro, creación del perfil, personalización del avatar, acceso a eventos, participación en juegos y visualización de recompensas. La experiencia de usuario será amigable, interactiva y pensada para todo tipo de jugadores, priorizando simplicidad y comodidad.
+También se habilitarán espacios publicitarios dentro de la tienda para promocionar lanzamientos, eventos y colaboraciones con creadores de contenido y estudios de videojuegos.
 
-### Seguridad
+---
 
-MetaGame integrará medidas destinadas a proteger los datos, perfiles y activos digitales de los usuarios. Se emplearán sistemas seguros de autenticación, almacenamiento y verificación para garantizar la integridad de la información.  
-Las transacciones o intercambios de ítems digitales estarán protegidos mediante registros confiables que aseguran transparencia, trazabilidad y protección de la propiedad digital de cada usuario. Con esto, se busca generar confianza dentro de la plataforma y evitar el uso indebido de recursos digitales.
+### ✅ Interfaz de usuario
+
+La interfaz de MetaGame estará diseñada para ser intuitiva, atractiva y fácil de navegar. Los usuarios podrán:
+- Explorar la tienda en 3D
+- Consultar productos y descripciones
+- Realizar compras de manera sencilla
+- Participar en minijuegos y eventos
+- Visualizar recompensas obtenidas
+
+El sistema será accesible desde computadoras, dispositivos móviles y la plataforma de *The Sandbox*, priorizando una experiencia cómoda para todo tipo de jugadores.
+
+---
+
+### ✅ Seguridad
+
+Todas las compras y transacciones estarán protegidas mediante tecnología blockchain, asegurando:
+- Autenticidad de los activos digitales
+- Trazabilidad de cada compra
+- Propiedad verificable del usuario
+
+Se aplicarán autenticación segura y protección de datos personales, garantizando transparencia y evitando fraudes o duplicación de artículos.
 
 ---
 
 ## Situación actual
 
-En la actualidad, muchos proyectos digitales y videojuegos en línea no ofrecen espacios sociales integrales ni experiencias personalizables dentro de mundos virtuales. La mayoría de plataformas se enfocan únicamente en la jugabilidad, dejando de lado la interacción social, el sentido de comunidad y la creación de entornos digitales compartidos.  
-Además, gran parte de los jugadores buscan experiencias más inmersivas que no solo permitan jugar, sino convivir, personalizar y formar parte de un espacio digital en constante evolución.
+Actualmente, la mayoría de tiendas digitales se limitan a catálogos tradicionales y no ofrecen experiencias interactivas dentro de mundos virtuales. Muchas plataformas no combinan comercio, interacción social y actividades gamificadas en un mismo entorno, lo que reduce la inmersión y el sentido de comunidad.
+
+Los usuarios buscan espacios donde puedan comprar, convivir, jugar y personalizar su identidad digital en tiempo real.
 
 ---
 
 ## Problemática
 
-La principal problemática que MetaGame busca resolver es la falta de entornos virtuales centrados en la comunidad, la personalización y la interacción social dentro del mundo gamer. En muchos juegos actuales, los usuarios tienen funciones limitadas para convivir, personalizar o coleccionar elementos especiales, lo que limita la experiencia y la conexión entre jugadores.  
-MetaGame pretende ofrecer un espacio innovador, dinámico y social, donde los usuarios puedan divertirse, personalizar su identidad digital y formar parte de una comunidad global dentro del metaverso, construyendo una experiencia más completa y significativa.
+La principal problemática que MetaGame busca resolver es la falta de tiendas virtuales diseñadas como espacios sociales e interactivos dentro del metaverso. En muchas plataformas actuales, las opciones de personalización, convivencia y coleccionismo son limitadas, lo que reduce la experiencia global del usuario.
+
+MetaGame propone una solución innovadora integrando:
+- Comercio digital
+- Minijuegos con recompensas
+- Interacción social
+- Personalización del avatar
+- Comunidad gamer dentro del metaverso
+
+De esta manera, los jugadores podrán comprar, competir, coleccionar y convivir dentro de un mismo ecosistema digital.
