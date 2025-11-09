@@ -1,11 +1,12 @@
-### Catálogo de Requisitos del Sistema 
+## 📌 Catálogo de Requisitos del Sistema — MetaGame
 
 ---
 
+### 1. Información Personal del Usuario
 | ID | Información Personal del Usuario |
-|----|----------------------------------|
-| **Objetivo asociado** | OBJ-01 Gestionar usuarios de la plataforma |
-| **Requisito asociado** | RF-01 Registro de usuario<br>RF-02 Modificación de perfil<br>RF-03 Eliminación de cuenta |
+|-----|---------------------------------|
+| **Objetivo asociado** | OBJ–01 Gestionar usuarios de la plataforma |
+| **Requisito asociado** | RF–01 Registro de usuario<br>RF–02 Modificación de perfil<br>RF–03 Eliminación de cuenta |
 | **Descripción** | El sistema permitirá registrar y gestionar la información del usuario, incluyendo la creación de perfiles, autenticación y actualización de datos personales dentro de MetaGame. |
 | **Datos específicos** | - Nombre de usuario<br>- Correo electrónico<br>- Contraseña<br>- Preferencias y datos de perfil |
 | **Intervalo temporal** | Pasado y presente |
@@ -14,60 +15,52 @@
 
 ---
 
-| ID | Personalización del Avatar |
-|----|-----------------------------|
-| **Objetivo asociado** | OBJ-02 Gestionar la personalización de avatares |
-| **Requisito asociado** | RF-01 Modificar avatar<br>RF-02 Equipar ítems digitales<br>RF-03 Restablecer apariencia |
-| **Descripción** | El sistema permitirá que el usuario personalice la apariencia de su avatar utilizando ítems digitales exclusivos, modificando aspectos visuales como ropa, accesorios y características físicas. |
-| **Datos específicos** | - Modelo base del avatar<br>- Ítems equipados<br>- Historial de personalización |
+### 2. Personalización de Avatares
+| ID | Información de Personalización de Avatares |
+|-----|-------------------------------------------|
+| **Objetivo asociado** | OBJ–02 Gestionar la personalización de avatares |
+| **Requisito asociado** | RF–04 Selección de avatar<br>RF–05 Equipamiento de ítems<br>RF–06 Compra de accesorios |
+| **Descripción** | El sistema permitirá modificar la apariencia del avatar del usuario mediante accesorios, skins y objetos digitales adquiridos o ganados dentro de MetaGame. |
+| **Datos específicos** | - Skin seleccionada<br>- Accesorios equipados<br>- Historial de personalización |
+| **Intervalo temporal** | Presente |
+| **Estabilidad** | Alta |
+| **Comentario** | Ninguno |
+
+---
+
+### 3. Gestión de Ítems Digitales
+| ID | Información de Ítems Digitales |
+|-----|-------------------------------|
+| **Objetivo asociado** | OBJ–03 Gestionar ítems digitales |
+| **Requisito asociado** | RF–07 Registro de ítems comprados<br>RF–08 Almacenamiento en inventario<br>RF–09 Intercambio o canje interno |
+| **Descripción** | El sistema registrará y almacenará los ítems digitales de cada usuario, asegurando su propiedad, trazabilidad y disponibilidad dentro del metaverso. |
+| **Datos específicos** | - ID del ítem<br>- Fecha de adquisición<br>- Estado del ítem<br>- Propietario actual |
 | **Intervalo temporal** | Pasado y presente |
 | **Estabilidad** | Alta |
 | **Comentario** | Ninguno |
 
 ---
 
-| ID | Ítems Digitales |
-|----|------------------|
-| **Objetivo asociado** | OBJ-04 Gestionar ítems digitales de los usuarios |
-| **Requisito asociado** | RF-01 Registro de ítems adquiridos<br>RF-02 Visualización del inventario<br>RF-03 Transferencia o intercambio de ítems |
-| **Descripción** | El sistema registrará todos los ítems digitales adquiridos por los usuarios, asegurando su propiedad, autenticidad y disponibilidad en el entorno virtual para equipamiento o uso dentro de MetaGame. |
-| **Datos específicos** | - Nombre del ítem<br>- Tipo de ítem<br>- Fecha de adquisición<br>- Estado/uso del ítem |
+### 4. Tokens y Recompensas
+| ID | Información de Tokens y Recompensas |
+|-----|-------------------------------------|
+| **Objetivo asociado** | OBJ–05 Gestionar economía interna con tokens |
+| **Requisito asociado** | RF–10 Asignación de tokens por eventos<br>RF–11 Canje de tokens<br>RF–12 Historial de recompensas |
+| **Descripción** | El sistema permitirá otorgar tokens como recompensa por participación en minijuegos y torneos, además de permitir su almacenamiento, consulta y canje. |
+| **Datos específicos** | - Cantidad de tokens acumulados<br>- Historial de ganancias<br>- Canjes realizados |
 | **Intervalo temporal** | Pasado y presente |
 | **Estabilidad** | Alta |
 | **Comentario** | Ninguno |
 
 ---
 
-| ID | Actividades y Eventos Virtuales |
-|----|---------------------------------|
-| **Objetivo asociado** | OBJ-03 Gestionar actividades y eventos virtuales |
-| **Requisito asociado** | RF-01 Registro de evento<br>RF-02 Participación del usuario<br>RF-03 Historial de actividades |
-| **Descripción** | El sistema permitirá registrar y administrar eventos dentro del metaverso, como mini-juegos, retos o misiones, mostrando horarios, acceso, recompensas y participación de usuarios. |
-| **Datos específicos** | - Nombre del evento<br>- Tipo de actividad<br>- Fecha y duración<br>- Recompensas obtenidas |
+### 5. Convenios con Desarrolladores
+| ID | Información de Convenios con Desarrolladores |
+|-----|---------------------------------------------|
+| **Objetivo asociado** | OBJ–11 Gestionar convenios con desarrolladores de videojuegos |
+| **Requisito asociado** | RF–13 Registro de desarrolladores<br>RF–14 Publicación de videojuegos en la tienda<br>RF–15 Venta de productos a usuarios |
+| **Descripción** | El sistema permitirá la incorporación de desarrolladores externos, el registro de videojuegos y su disponibilidad para venta dentro de MetaGame. |
+| **Datos específicos** | - Datos del desarrollador<br>- Títulos publicados<br>- Fecha de publicación<br>- Ventas realizadas |
 | **Intervalo temporal** | Pasado y presente |
-| **Estabilidad** | Alta |
-| **Comentario** | Ninguno |
-
----
-
-| ID | Interacciones sociales |
-|----|-------------------------|
-| **Objetivo asociado** | OBJ-05 Gestionar interacciones sociales |
-| **Requisito asociado** | RF-01 Enviar y recibir mensajes<br>RF-02 Agregar amigos<br>RF-03 Creación de grupos o equipos |
-| **Descripción** | El sistema permitirá la comunicación entre usuarios, interacción dentro de espacios virtuales, envío de mensajes, creación de grupos y participación en actividades sociales. |
-| **Datos específicos** | - Lista de amigos<br>- Mensajes enviados/recibidos<br>- Equipos o grupos creados |
-| **Intervalo temporal** | Pasado y presente |
-| **Estabilidad** | Alta |
-| **Comentario** | Ninguno |
-
----
-
-| ID | Recompensas y Progresión |
-|----|---------------------------|
-| **Objetivo asociado** | OBJ-06 Gestionar recompensas dentro de la plataforma |
-| **Requisito asociado** | RF-01 Registro de recompensas<br>RF-02 Historial de logros<br>RF-03 Entrega automática de premios |
-| **Descripción** | El sistema gestionará las recompensas obtenidas por los usuarios al participar en eventos, mini-juegos o misiones, registrando logros y avances dentro de MetaGame. |
-| **Datos específicos** | - Tipo de recompensa<br>- Método de obtención<br>- Fecha entregada<br>- Estado (reclamada/no reclamada) |
-| **Intervalo temporal** | Pasado y presente |
-| **Estabilidad** | Alta |
+| **Estabilidad** | Media |
 | **Comentario** | Ninguno |
