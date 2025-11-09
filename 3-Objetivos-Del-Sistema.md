@@ -10,3 +10,4 @@
 | OBJ–08 | Gestionar publicidad y anuncios: El sistema deberá mostrar promociones, eventos y lanzamientos dentro de la tienda virtual. | Media | Ninguno |
 | OBJ–09 | Proveer una experiencia de usuario intuitiva: El sistema deberá contar con una interfaz clara, accesible y compatible con diferentes dispositivos. | Alta | Ninguno |
 | OBJ–10 | Garantizar seguridad de datos y activos digitales: El sistema deberá proteger la información de usuarios, transacciones y propiedad de ítems digitales. | Alta | Ninguno |
+| OBJ–11 | Gestionar convenios con desarrolladores de videojuegos: El sistema deberá permitir la incorporación de proveedores externos, facilitar acuerdos comerciales y habilitar la publicación de sus videojuegos dentro de MetaGame. | Media | Ninguno |
