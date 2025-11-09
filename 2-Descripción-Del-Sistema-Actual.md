@@ -1,5 +1,3 @@
-## 🌐 Descripción Panorámica del Sistema — MetaGame
-
 MetaGame será una tienda virtual de videojuegos integrada en **The Sandbox**, enfocada en ofrecer comercio digital, experiencia interactiva y entretenimiento dentro del metaverso. El sistema permitirá a los usuarios:
 
 - Comprar **productos digitales** como skins, ítems coleccionables y artículos de edición limitada.
