@@ -1,16 +1,29 @@
-MetaGame será una tienda virtual de videojuegos integrada en **The Sandbox**, enfocada en ofrecer comercio digital, experiencia interactiva y entretenimiento dentro del metaverso. El sistema permitirá a los usuarios:
+MetaGame será una tienda virtual de videojuegos integrada en **The Sandbox**, enfocada en comercio digital, interacción social y entretenimiento gamificado dentro del metaverso.  
+El sistema permitirá a los usuarios:
 
-- Comprar **productos digitales** como skins, ítems coleccionables y artículos de edición limitada.
-- Adquirir videojuegos mediante convenios con **desarrolladores** que podrán publicar y vender sus obras dentro de la tienda.
-- Acceder a **publicidad y anuncios de eventos** internos, como promociones, lanzamientos y actividades especiales.
+- Comprar **productos digitales** (skins, ítems especiales, artículos de edición limitada).
+- Adquirir videojuegos mediante acuerdos con **desarrolladores** que podrán vender sus títulos dentro de la tienda.
+- Acceder a **publicidad de eventos**, lanzamientos, promociones y actividades internas.
 
-Además, MetaGame incluirá **mini videojuegos** y dinámicas de participación como torneos, retos y búsquedas del tesoro. Los usuarios podrán obtener recompensas como:
+### Mini-juegos y recompensas
+MetaGame incluirá mini videojuegos como torneos, carreras, retos y búsquedas del tesoro.  
+Los usuarios podrán ganar:
 
 - Premios
 - Descuentos
 - Productos exclusivos
-- **Tokens** con valor dentro de la plataforma para canjear por contenido digital
+- **Tokens digitales**
 
-El sistema combinará comercio, entretenimiento y socialización en un entorno 3D, creando una experiencia inmersiva donde jugadores y desarrolladores interactúan en tiempo real.
+### Funcionamiento de los Tokens
 
+Los tokens serán una forma de **moneda digital interna** utilizada dentro de MetaGame. Su funcionamiento será:
 
+- **Obtener tokens**: se ganarán al completar misiones, participar en minijuegos o quedar entre los mejores jugadores en torneos.
+- **Canjear tokens**: podrán usarse para comprar objetos digitales, obtener skins, adquirir descuentos e incluso desbloquear contenido exclusivo dentro de la tienda.
+- **Acumular tokens**: cada usuario podrá almacenar sus tokens en su perfil, permitiendo ahorrar y administrarlos a largo plazo.
+- **Intercambio**: algunos tokens podrán intercambiarse por otros premios o ítems dentro del sistema, según las reglas del evento.
+- **Valor digital**: dependiendo del diseño del sistema, los tokens podrán funcionar como un activo digital con registro en la blockchain de The Sandbox, asegurando transparencia y propiedad del usuario.
+
+---
+
+En conjunto, MetaGame fusionará comercio, eventos, videojuegos y economía digital, creando una experiencia inmersiva donde cada jugador podrá divertirse, competir, coleccionar, comprar y obtener recompensas reales dentro del metaverso.
