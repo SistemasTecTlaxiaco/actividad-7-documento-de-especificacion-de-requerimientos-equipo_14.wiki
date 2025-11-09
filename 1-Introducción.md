@@ -13,6 +13,7 @@ MetaGame permitirá a los usuarios ingresar con su avatar y explorar la tienda d
 - Accesorios
 - Ítems coleccionables
 - Artículos de edición limitada  
+
 Todo respaldado por tecnología blockchain para garantizar propiedad auténtica y segura.
 
 La plataforma incluirá la venta de videojuegos en colaboración con desarrolladores, donde los usuarios podrán adquirir títulos completos, preventas o contenido digital. Además, se integrarán mini videojuegos, torneos y actividades interactivas que otorgarán recompensas, descuentos o artículos exclusivos para incentivar la participación constante.
