@@ -1,13 +1,11 @@
+#Objetivos del Sistema
+
 | Código | Objetivo del sistema | Estabilidad | Comentarios |
-|--------|----------------------|-------------|-------------|
-| OBJ–01 | Gestionar usuarios de la plataforma: El sistema deberá permitir el registro, autenticación y administración de usuarios, así como la creación de perfiles dentro de MetaGame. | Alta | Ninguno |
-| OBJ–02 | Gestionar la personalización de avatares: El sistema deberá permitir a los usuarios modificar la apariencia de su avatar mediante ítems y accesorios digitales. | Alta | Ninguno |
-| OBJ–03 | Gestionar ítems digitales: El sistema deberá registrar, almacenar y vincular los productos digitales adquiridos por cada usuario, asegurando su propiedad y trazabilidad. | Alta | Ninguno |
-| OBJ–04 | Gestionar la venta de productos y videojuegos: El sistema deberá permitir la compra de skins, ítems digitales y videojuegos de desarrolladores asociados. | Alta | Ninguno |
-| OBJ–05 | Gestionar la economía interna con tokens: El sistema deberá permitir otorgar, almacenar y canjear tokens como forma de moneda digital dentro de MetaGame. | Alta | Ninguno |
-| OBJ–06 | Gestionar mini-juegos y eventos: El sistema deberá permitir la creación y ejecución de torneos, retos y búsquedas del tesoro, con registro de participantes. | Alta | Ninguno |
-| OBJ–07 | Otorgar recompensas y beneficios: El sistema deberá asignar premios, descuentos, ítems o tokens a los usuarios según su participación en actividades. | Alta | Ninguno |
-| OBJ–08 | Gestionar publicidad y anuncios: El sistema deberá mostrar promociones, eventos y lanzamientos dentro de la tienda virtual. | Media | Ninguno |
-| OBJ–09 | Proveer una experiencia de usuario intuitiva: El sistema deberá contar con una interfaz clara, accesible y compatible con diferentes dispositivos. | Alta | Ninguno |
-| OBJ–10 | Garantizar seguridad de datos y activos digitales: El sistema deberá proteger la información de usuarios, transacciones y propiedad de ítems digitales. | Alta | Ninguno |
-| OBJ–11 | Gestionar convenios con desarrolladores de videojuegos: El sistema deberá permitir la incorporación de proveedores externos, facilitar acuerdos comerciales y habilitar la publicación de sus videojuegos dentro de MetaGame. | Media | Ninguno |
+| :--- | :--- | :--- | :--- |
+| **OBJ-01** | **Objetivo de Transacción de Productos Digitales:** Establecer un sistema robusto que permita la venta y entrega exitosa de productos digitales exclusivos (NFTs, *skins*, ítems de edición limitada). | Alta | Prioridad para la monetización inicial. |
+| **OBJ-02** | **Objetivo de Integración de Videojuegos:** Implementar los mecanismos para integrar y facilitar la venta de videojuegos completos de desarrolladores externos mediante acuerdos y licencias. | Media | Depende de la gestión de convenios con terceros. |
+| **OBJ-03** | **Objetivo de Participación con Mini-juegos:** Desarrollar y ofrecer una variedad de mini-juegos interactivos y dinámicos (torneos, búsquedas de tesoros) para aumentar el *engagement* de los usuarios. | Alta | Fundamental para la experiencia y la retención. |
+| **OBJ-04** | **Objetivo de Promoción y Anuncios:** Crear una funcionalidad de gestión de contenido que permita la publicación oportuna y visible de publicidad, anuncios y promoción de eventos. | Alta | Necesario para la comunicación y la generación de ingresos publicitarios. |
+| **OBJ-05** | **Objetivo de Recompensas y Exclusividad:** Gestionar un sistema de premios y recompensas que distribuya descuentos, productos exclusivos e ítems especiales a los participantes activos en los mini-juegos. | Media | Integración directa con los sistemas de inventario y *blockchain*. |
+| **OBJ-06** | **Objetivo de Operatividad y Fiabilidad:** Garantizar la disponibilidad constante y la estabilidad operativa de la plataforma, asegurando la seguridad y la integridad de todas las transacciones *blockchain*. | Crítica | El objetivo más importante para la confianza del usuario. |
+| **OBJ-07** | **Objetivo de Experiencia del Usuario (UX):** Proporcionar una experiencia de usuario fluida e intuitiva que permita a los visitantes navegar, buscar productos y completar sus compras con la mínima fricción. | Alta | Impacta directamente la tasa de conversión. |
