@@ -1,1 +1,3 @@
-<img width="1884" height="985" alt="image" src="https://github.com/user-attachments/assets/d3b9ca0e-9dbe-494e-8e1c-883de21f54e0" />
+
+<img width="3900" height="2190" alt="mermaid-ai-diagram-2025-11-18-234100" src="https://github.com/user-attachments/assets/1315c8cc-1f32-4e09-9ec1-0c78f37286c5" />
+
